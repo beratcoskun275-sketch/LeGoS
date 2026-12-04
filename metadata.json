@@ -1,0 +1,8 @@
+{
+  "name": " LeGoS Türkçe Oyunlaştırma Materyali",
+  "description": "TÜBİTAK 2204-B Projesi LeGoS: 5, 6, 7 ve 8. sınıf Türkçe müfredatını Türkiye Yüzyılı Maarif Modeli doğrultusunda oyunlaştırarak öğreten çoklu platform dijital eğitim materyali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

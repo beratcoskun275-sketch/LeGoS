@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes legosFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes legosFloatReverse {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes legosDashFlow {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.hero-float-slow {
+  animation: 5.5s ease-in-out infinite legosFloat;
+}
+
+.hero-float-reverse {
+  animation: 6.5s ease-in-out infinite legosFloatReverse;
+}
+
+.hero-dash-flow {
+  animation: 2.2s linear infinite legosDashFlow;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-float-slow,
+  .hero-float-reverse,
+  .hero-dash-flow {
+    animation: none;
+  }
+}
